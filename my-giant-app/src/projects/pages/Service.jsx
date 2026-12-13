@@ -77,196 +77,175 @@ const Service = ({TalkOpen}) => {
 
         ">
           {/* service card */}
-          <div className="w-full h-210 rounded-xl flex flex-col items-center justify-start border border-zinc-700 shadow shadow-[#ec711e] bg-[#161618]">
-            <div className="w-full h-80 lg:h-100 bg-amber-"><img src={adobe} className="object-cover w-full h-full rounded-t-xl" /></div>
-            <div className="flex flex-col items-center justify-evenly h-140  w-full gap-5 ">
-              <p className="text-5xl text-white font-medium sm:text-center">Adobe Illustrator</p>
-               <h1 className="text-center text-lg font-semibold sm:px-4">professional photo retouching manipulation and enhencement service with reqiured expertise making the target expectation came alive</h1> 
-            </div>
-            <div className="flex flex-col items-start justify-around w-full h-full px-2">
-              <div className="flex flex-row items-start mt-5 justify-center w-full h-full">
-                <div className="flex flex-col items-center justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Retouching</li>
-                    <li className="text-lg text-white list-disc "> Munipulation</li>
-                    <li className="text-lg text-white list-disc ">Color.Grading</li>
-                    <li className="text-lg text-white list-disc ">Stunning.Vsual</li>
-                  </ul>
-                </div>
-                <div className="flex flex-col items-end justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Background.Removal</li>
-                    <li className="text-lg text-white list-disc ">Image.Restoration</li>
-                    <li className="text-lg text-white list-disc ">Enhancement</li>
-                    <li className="text-lg text-white list-disc ">Lighting.Correction</li>
-                  </ul>
-                </div>
-                  
-              </div>
+         <div className="w-full h-250 md:h-230 sm:h-230 rounded-xl border-zinc-700 shadow shadow-[#ec711e] bg-[#161618] hover hover:border-[#ec711e] flex flex-col items-center justify-start ">
+          <div className="w-full h-90  rounded-t-xl"><img src={adobe} className="w-full object-cover h-full rounded-t-xl" /></div>
+          <div className="w-full h-60  flex flex-col items-center justify-around">
+            <p className="text-5xl text-white font-medium sm:text-center  ">Adobe Illustrator</p>
+            <h1 className="text-center text-lg font-semibold sm:px-4 min-[300px]:text-[17px] min-[400px]:text-lg">professional photo retouching manipulation and enhencement service with reqiured expertise making the target expectation came alive</h1> 
 
-            </div>
-            <button type="button" onClick={TalkOpen} className="w-70 h-70 min-[320px]:h-60 min-[320px]:w-60  flex items-center justify-center mb-4 hover:shadow-[#ec711e] hover:shadow-lx  rounded-full text-white text-2xl font-semibold cursor-pointer border border-[#ec711e] hover:backdrop-blur-3xl ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center">&#8594;</span> </button>
           </div>
-
-           <div className="w-full h-210 rounded-xl flex flex-col items-center justify-start border border-zinc-700 shadow shadow-[#ec711e] bg-[#161618]">
-            <div className="w-full h-80 lg:h-100 bg-amber-"><img src={flatdesigning} className="object-cover w-full h-full rounded-t-xl" /></div>
-            <div className="flex flex-col items-center justify-evenly h-140  w-full gap-5 lg:gap-3 ">
-              <p className="text-5xl text-white font-medium">Designing</p>
-              <p className="text-xl text-white font-bold">UV DTF PRINTING machine</p>
-               <h1 className="text-center text-lg font-semibold sm:px-4">professional photo retouching manipulation and enhencement service with reqiured expertise making the target expectation came alive</h1> 
+          {/* sparet cards */}
+          <div className="flex flex-row w-full h-70 md:h-55 sm:h-55 gap-1 ">
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+              <li className="text-lg text-white list-disc ">Retouching</li>
+              <li className="text-lg text-white list-disc "> Munipulation</li>
+              <li className="text-lg text-white list-disc ">Color.Grading</li>
+              <li className="text-lg text-white list-disc ">Stunning.Vsual</li>
             </div>
-            <div className="flex flex-col items-start justify-around w-full h-full px-2">
-              <div className="flex flex-row items-start mt-5 justify-center w-full h-full">
-                <div className="flex flex-col items-center justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Retouch</li>
-                    <li className="text-lg text-white list-disc ">Digital</li>
-                    <li className="text-lg text-white list-disc ">Enhencement</li>
-                    <li className="text-lg text-white list-disc ">stunishing</li>
-                  </ul>
-                </div>
-                <div className="flex flex-col items-end justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Retouch</li>
-                    <li className="text-lg text-white list-disc ">Manipulation</li>
-                    <li className="text-lg text-white list-disc ">Enhencement</li>
-                    <li className="text-lg text-white list-disc ">stunishing</li>
-                  </ul>
-                </div>
-                  
-              </div>
-
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+              <li className="text-lg text-white list-disc text-center ">Enhencement</li>
+              <li className="text-lg text-white list-disc ">Image.Restoration</li>
+              <li className="text-lg text-white list-disc ">Background.Removal</li>
+              <li className="text-lg text-white list-disc ">Lighting.Correction</li>
             </div>
-            <button type="button" onClick={TalkOpen} className="w-70 h-70 min-[320px]:h-60 min-[320px]:w-60 flex  items-center justify-center mb-5 hover:shadow-[#ec711e] hover:shadow-lx  rounded-full text-white text-2xl lg:text-xl  font-semibold cursor-pointer border border-[#ec711e] hover:backdrop-blur-3xl ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center">&#8594;</span> </button>
+            
           </div>
+          {/* sparet cards end */}
+             <button type="button" onClick={TalkOpen} className="w-70 h-20 flex flex-row  border-2 border-[#ec711e] items-center rounded-xl mt- justify-center text-white text-2xl font-semibold cursor-pointer  ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center mb-2">&#8594;</span> </button>
+         </div>
 
-           <div className="w-full h-210 rounded-xl flex flex-col items-center justify-start border border-zinc-700 shadow shadow-[#ec711e] bg-[#161618]">
-            <div className="w-full h-80 lg:h-100 bg-amber-"><img src={printing} className="object-cover w-full h-full rounded-t-xl" /></div>
-            <div className="flex flex-col items-center justify-evenly h-140  w-full gap-3 ">
-              <p className="text-5xl text-white font-medium">Printing</p>
-              <p className="text-xl text-white font-bold">LARGE FORMAT machine</p>
-               <h1 className="text-center text-lg font-semibold sm:px-4">Premium print finishes including foil stamping, embossing, and luxury cardstocks No pixelation, no mistakes. Just crisp, high-resolution prints every time.</h1> 
-            </div>
-            <div className="flex flex-col items-start justify-around w-full h-full px-2">
-              <div className="flex flex-row items-start mt-5 justify-center w-full h-full">
-                <div className="flex flex-col items-center justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Bespoke Layouts</li>
-                    <li className="text-lg text-white list-disc ">Custom Typography</li>
-                    <li className="text-lg text-white list-disc ">Color Palette</li>
-                    <li className="text-lg text-white list-disc ">Them Integration</li>
-                  </ul>
-                </div>
-                <div className="flex flex-col items-end justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Luxury Finishes</li>
-                    <li className="text-lg text-white list-disc ">Paper Stock Selection</li>
-                    <li className="text-lg text-white list-disc ">Digital RSVP Kits</li>
-                    <li className="text-lg text-white list-disc ">Print-Ready Files</li>
-                  </ul>
-                </div>
-                  
-              </div>
+          <div className="w-full h-250 md:h-230 sm:h-230  rounded-xl border-zinc-700 shadow shadow-[#ec711e] bg-[#161618] hover hover:border-[#ec711e] flex flex-col items-center justify-start ">
+          <div className="w-full h-90  rounded-t-xl"><img src={flatdesigning} className="w-full object-cover h-full rounded-t-xl" /></div>
+          <div className="w-full h-60  flex flex-col items-center justify-around">
+            <p className="text-5xl text-white font-medium sm:text-center">Designing</p>
+            <p className="text-xl text-white font-bold">UV DTF PRINTING machine</p>
+            <h1 className="text-center text-lg font-semibold sm:px-4 min-[300px]:text-[17px] min-[400px]:text-lg">professional photo retouching manipulation and enhencement service with reqiured expertise making the target expectation came alive</h1> 
 
-            </div>
-            <button type="button" onClick={TalkOpen} className="w-70 h-70 min-[320px]:h-60 min-[320px]:w-60 flex items-center justify-center mb-5 hover:shadow-[#ec711e] hover:shadow-lx  rounded-full text-white text-2xl font-semibold cursor-pointer border border-[#ec711e] hover:backdrop-blur-3xl ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center">&#8594;</span> </button>
           </div>
-
-           <div className="w-full h-210 rounded-xl flex flex-col items-center justify-start border border-zinc-700 shadow shadow-[#ec711e] bg-[#161618]">
-            <div className="w-full h-80 lg:h-100 bg-amber-"><img src={sbranding} className="object-cover w-full h-full rounded-t-xl" /></div>
-            <div className="flex flex-col items-center justify-evenly h-140  w-full gap-3 ">
-              <p className="text-5xl text-white font-medium">Branding</p>
-              <p className="text-xl text-white font-bold">OFFSET PRINTING machine</p>
-               <h1 className="text-center text-lg font-semibold sm:px-4">professional photo retouching manipulation and enhencement service with reqiured expertise making the target expectation came alive</h1> 
+          {/* sparet cards */}
+          <div className="flex flex-row w-full h-70 md:h-55 sm:h-55 gap-1">
+            <div className="w-full h-full  flex flex-col items-center justify-evenly px-3">
+              <li className="text-lg text-white list-disc ">Retouching</li>
+              <li className="text-lg text-white list-disc "> Munipulation</li>
+              <li className="text-lg text-white list-disc ">Color.Grading</li>
+              <li className="text-lg text-white list-disc ">Stunning.Vsual</li>
             </div>
-            <div className="flex flex-col items-start justify-around w-full h-full px-2">
-              <div className="flex flex-row items-start mt-5 justify-center w-full h-full">
-                <div className="flex flex-col items-center justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Custom Logo Design</li>
-                    <li className="text-lg text-white list-disc ">Brand Strategy</li>
-                    <li className="text-lg text-white list-disc ">Typograph Styling</li>
-                    <li className="text-lg text-white list-disc ">Color Psychology</li>
-                  </ul>
-                </div>
-                <div className="flex flex-col items-end justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Brand Guideline</li>
-                    <li className="text-lg text-white list-disc ">visual Assets</li>
-                    <li className="text-lg text-white list-disc ">Callateral Systems</li>
-                    <li className="text-lg text-white list-disc ">Rebranding Services</li>
-                  </ul>
-                </div>
-                  
-              </div>
-
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+            <li className="text-lg text-white list-disc ">Retouch</li>
+            <li className="text-lg text-white list-disc ">Manipulation</li>
+            <li className="text-lg text-white list-disc ">Enhencement</li>
+            <li className="text-lg text-white list-disc ">stunishing</li>
             </div>
-            <button type="button" onClick={TalkOpen} className="w-70 h-70 min-[320px]:h-60 min-[320px]:w-60 flex items-center justify-center mb-5 hover:shadow-[#ec711e] hover:shadow-lx  rounded-full text-white text-2xl font-semibold cursor-pointer border border-[#ec711e] hover:backdrop-blur-3xl ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center">&#8594;</span> </button>
+            
           </div>
+          {/* sparet cards end */}
+             <button type="button" onClick={TalkOpen} className="w-70 h-20 flex flex-row  border-2 border-[#ec711e] items-center rounded-xl mt- justify-center text-white text-2xl font-semibold cursor-pointer  ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center mb-2">&#8594;</span> </button>
+         </div>
 
-          <div className="w-full h-210 rounded-xl flex flex-col items-center justify-start border border-zinc-700 shadow shadow-[#ec711e] bg-[#161618]">
-            <div className="w-full h-80 lg:h-100 bg-amber-"><img src={envitation} className="object-cover w-full h-full rounded-t-xl" /></div>
-            <div className="flex flex-col items-center justify-evenly h-140  w-full gap-5 ">
-              <p className="text-5xl text-white font-medium">Invitation Card</p>
-               <h1 className="text-center text-lg font-semibold sm:px-4"> Set the tone for your big day with custom-tailored event stationery Modern, elegant, and unforgettable layouts for weddings, galas, and milestones. </h1> 
-            </div>
-            <div className="flex flex-col items-start justify-around w-full h-full px-2">
-              <div className="flex flex-row items-start mt-5 justify-center w-full h-full">
-                <div className="flex flex-col items-center justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Retouch</li>
-                    <li className="text-lg text-white list-disc ">Manipulation</li>
-                    <li className="text-lg text-white list-disc ">Enhencement</li>
-                    <li className="text-lg text-white list-disc ">stunishing</li>
-                  </ul>
-                </div>
-                <div className="flex flex-col items-end justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Retouch</li>
-                    <li className="text-lg text-white list-disc ">Manipulation</li>
-                    <li className="text-lg text-white list-disc ">Enhencement</li>
-                    <li className="text-lg text-white list-disc ">stunishing</li>
-                  </ul>
-                </div>
-                  
-              </div>
+          <div className="w-full h-250 md:h-230 sm:h-230  rounded-xl border-zinc-700 shadow shadow-[#ec711e] bg-[#161618] hover hover:border-[#ec711e] flex flex-col items-center justify-start ">
+          <div className="w-full h-90  rounded-t-xl"><img src={printing} className="w-full object-cover h-full rounded-t-xl" /></div>
+          <div className="w-full h-60  flex flex-col items-center justify-around">
+            <p className="text-5xl text-white font-medium sm:text-center">Designing</p>
+            <p className="text-xl text-white font-bold">LARGE FORMAT machine</p>
+            <h1 className="text-center text-lg font-semibold sm:px-4 min-[300px]:text-[17px] min-[400px]:text-lg">Premium print finishes including foil stamping, embossing, and luxury cardstocks No pixelation, no mistakes. Just crisp, high-resolution prints every time.</h1> 
 
-            </div>
-            <button type="button" onClick={TalkOpen} className="w-70 h-70 min-[320px]:h-60 min-[320px]:w-60 flex items-center justify-center mb-5 hover:shadow-[#ec711e] hover:shadow-lx  rounded-full text-white text-2xl font-semibold cursor-pointer border border-[#ec711e] hover:backdrop-blur-3xl ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center">&#8594;</span> </button>
           </div>
-
-          <div className="w-full h-210 rounded-xl flex flex-col items-center justify-start border border-zinc-700 shadow shadow-[#ec711e] bg-[#161618]">
-            <div className="w-full h-80 lg:h-100 bg-amber-"><img src={card1} className="object-cover w-full h-full rounded-t-xl" /></div>
-            <div className="flex flex-col items-center justify-evenly h-140  w-full gap-5 ">
-              <p className="text-5xl text-white font-medium text-center min-[320px]:text-4xl min-[360px]:text-5xl ">Bussiness Card</p>
-               <h1 className="text-center text-lg font-semibold sm:px-4">Pocket-sized branding that speaks volumes before you even say a word Stand out in a stack with bold, strategic business card layouts.</h1> 
+          {/* sparet cards */}
+          <div className="flex flex-row w-full h-70 md:h-55 sm:h-55 gap-1 px-3">
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+              <li className="text-lg text-white list-disc ">Bespoke Layouts</li>
+              <li className="text-lg text-white list-disc ">Custom.Typography</li>
+              <li className="text-lg text-white list-disc ">Color Palette</li>
+              <li className="text-lg text-white list-disc ">Them Integration</li>
             </div>
-            <div className="flex flex-col items-start justify-around w-full h-full px-2">
-              <div className="flex flex-row items-start mt-5 justify-center w-full h-full">
-                <div className="flex flex-col items-center justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Retouch</li>
-                    <li className="text-lg text-white list-disc ">Manipulation</li>
-                    <li className="text-lg text-white list-disc ">Enhencement</li>
-                    <li className="text-lg text-white list-disc ">stunishing</li>
-                  </ul>
-                </div>
-                <div className="flex flex-col items-end justify-start w-full h-full px-4">
-                  <ul className="flex gap-5 flex-col">
-                    <li className="text-lg text-white list-disc ">Retouch</li>
-                    <li className="text-lg text-white list-disc ">Manipulation</li>
-                    <li className="text-lg text-white list-disc ">Enhencement</li>
-                    <li className="text-lg text-white list-disc ">stunishing</li>
-                  </ul>
-                </div>
-                  
-              </div>
-
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+            <li className="text-lg text-white list-disc ">Luxury Finishes</li>
+            <li className="text-lg text-white list-disc ">Paper Stock </li>
+            <li className="text-lg text-white list-disc ">Digital RSVP Kits</li>
+            <li className="text-lg text-white list-disc ">Print-Ready Files</li>
             </div>
-            <button type="button" onClick={TalkOpen} className="w-70 h-70 min-[320px]:h-60 min-[320px]:w-60  flex items-center justify-center mb-5 hover:shadow-[#ec711e] hover:shadow-lx  rounded-full text-white text-2xl font-semibold cursor-pointer border border-[#ec711e] hover:backdrop-blur-3xl ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center">&#8594;</span> </button>
+            
           </div>
- 
+          {/* sparet cards end */}
+             <button type="button" onClick={TalkOpen} className="w-70 h-20 flex flex-row  border-2 border-[#ec711e] items-center rounded-xl mt- justify-center text-white text-2xl font-semibold cursor-pointer  ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center mb-2">&#8594;</span> </button>
+         </div>
+
+          <div className="w-full h-250 md:h-230 sm:h-230 rounded-xl border-zinc-700 shadow shadow-[#ec711e] bg-[#161618] hover hover:border-[#ec711e] flex flex-col items-center justify-start ">
+          <div className="w-full h-90  rounded-t-xl"><img src={sbranding} className="w-full object-cover h-full rounded-t-xl" /></div>
+          <div className="w-full h-60  flex flex-col items-center justify-around">
+            <p className="text-5xl text-white font-medium sm:text-center">Branding</p>
+            <p className="text-xl text-white font-bold">OFFSET PRINTING machine</p>
+            <h1 className="text-center text-lg font-semibold sm:px-4 min-[300px]:text-[17px] min-[400px]:text-lg">professional photo retouching manipulation and enhencement service with reqiured expertise making the target expectation came alive</h1> 
+
+          </div>
+          {/* sparet cards */}
+          <div className="flex flex-row w-full h-70 md:h-55 sm:h-55 gap-1">
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+              <li className="text-lg text-white list-disc ">Logo Design</li>
+              <li className="text-lg text-white list-disc ">Brand Strategy</li>
+              <li className="text-lg text-white list-disc ">Typograph Styling</li>
+              <li className="text-lg text-white list-disc ">Color Psychology</li>
+            </div>
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+            <li className="text-lg text-white list-disc ">Brand Guideline</li>
+            <li className="text-lg text-white list-disc ">visual Assets</li>
+            <li className="text-lg text-white list-disc ">Callateral Systems</li>
+            <li className="text-lg text-white list-disc ">Rebranding Services</li>
+            </div>
+            
+          </div>
+          {/* sparet cards end */}
+             <button type="button" onClick={TalkOpen} className="w-70 h-20 flex flex-row  border-2 border-[#ec711e] items-center rounded-xl mt- justify-center text-white text-2xl font-semibold cursor-pointer  ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center mb-2">&#8594;</span> </button>
+         </div>
+
+          <div className="w-full h-250 md:h-230 sm:h-230  rounded-xl border-zinc-700 shadow shadow-[#ec711e] bg-[#161618] hover hover:border-[#ec711e] flex flex-col items-center justify-start ">
+          <div className="w-full h-90  rounded-t-xl"><img src={envitation} className="w-full object-cover h-full rounded-t-xl" /></div>
+          <div className="w-full h-60  flex flex-col items-center justify-around">
+            <p className="text-5xl text-white font-medium sm:text-center">Invitation Card</p>
+            <p className="text-xl text-white font-bold">UV DTF PRINTING machine</p>
+            <h1 className="text-center text-lg font-semibold sm:px-4 min-[300px]:text-[17px] min-[400px]:text-lg"> Set the tone for your big day with custom-tailored event stationery Modern, elegant, and unforgettable layouts for weddings, galas, and milestones.</h1> 
+
+          </div>
+          {/* sparet cards */}
+          <div className="flex flex-row w-full h-70 md:h-55 sm:h-55 gap-1">
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+              <li className="text-lg text-white list-disc ">Retouching</li>
+              <li className="text-lg text-white list-disc "> Munipulation</li>
+              <li className="text-lg text-white list-disc ">Color.Grading</li>
+              <li className="text-lg text-white list-disc ">Stunning.Vsual</li>
+            </div>
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+            <li className="text-lg text-white list-disc ">Retouch</li>
+            <li className="text-lg text-white list-disc ">Manipulation</li>
+            <li className="text-lg text-white list-disc ">Enhencement</li>
+            <li className="text-lg text-white list-disc ">stunishing</li>
+            </div>
+            
+          </div>
+          {/* sparet cards end */}
+             <button type="button" onClick={TalkOpen} className="w-70 h-20 flex flex-row  border-2 border-[#ec711e] items-center rounded-xl mt- justify-center text-white text-2xl font-semibold cursor-pointer  ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center mb-2">&#8594;</span> </button>
+         </div>
+
+         
+          <div className="w-full h-250 md:h-230 sm:h-230 rounded-xl border-zinc-700 shadow shadow-[#ec711e] bg-[#161618] hover hover:border-[#ec711e] flex flex-col items-center justify-start ">
+          <div className="w-full h-90  rounded-t-xl"><img src={card1} className="w-full object-cover h-full rounded-t-xl" /></div>
+          <div className="w-full h-60  flex flex-col items-center justify-around">
+            <p className="text-5xl text-white font-medium sm:text-center">Bussiness Card</p>
+            <p className="text-xl text-white font-bold">UV DTF PRINTING machine</p>
+            <h1 className="text-center text-lg font-semibold sm:px-4 min-[300px]:text-[17px] min-[400px]:text-lg"> Pocket-sized branding that speaks volumes before you even say a word Stand out in a stack with bold, strategic business card layouts.</h1> 
+
+          </div>
+          {/* sparet cards */}
+          <div className="flex flex-row w-full h-70 md:h-55 sm:h-55 gap-1">
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+              <li className="text-lg text-white list-disc ">Retouching</li>
+              <li className="text-lg text-white list-disc "> Munipulation</li>
+              <li className="text-lg text-white list-disc ">Color.Grading</li>
+              <li className="text-lg text-white list-disc ">Stunning.Vsual</li>
+            </div>
+            <div className="w-full h-full  flex flex-col items-center justify-evenly">
+            <li className="text-lg text-white list-disc ">Retouch</li>
+            <li className="text-lg text-white list-disc ">Manipulation</li>
+            <li className="text-lg text-white list-disc ">Enhencement</li>
+            <li className="text-lg text-white list-disc ">stunishing</li>
+            </div>
+            
+          </div>
+          {/* sparet cards end */}
+             <button type="button" onClick={TalkOpen} className="w-70 h-20 flex flex-row  border-2 border-[#ec711e] items-center rounded-xl mt- justify-center text-white text-2xl font-semibold cursor-pointer  ">LET'S TALK <span className="relative left-5 text-4xl flex items-center justify-center mb-2">&#8594;</span> </button>
+         </div>
           {/* service card end*/}
+          
         </div>
          {/* footer start */}
           <div className="w-full h-300 flex flex-col  gap-5 px-3 items-center justify-evenly sm:grid sm:grid-cols-2 sm:h-170 sm:gap-5 md:grid md:grid-cols-2 md:h-170 md:gap-5
